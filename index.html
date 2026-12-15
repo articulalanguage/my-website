@@ -2,12 +2,671 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Welcome to Our Website</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Articula Language | English Language Coaching in Miami</title>
+  <meta name="description" content="Articula Language offers English language coaching, pronunciation development, professional communication and academic English support in Miami and South Florida, with online services available.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#122b46">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Articula Language | Speak with Confidence">
+  <meta property="og:description" content="English language development for professionals, individuals and students in Miami and South Florida, and online.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:wght@400;500;600;700&family=Noto+Sans&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --background: #F4F6F5;
+      --surface: #E3EBE7;
+      --text: #1C2736;
+      --navy: #122B46;
+      --blue: #1F568A;
+      --accent: #B4532A;
+      --error: #9E3535;
+      --serif: "Source Serif 4", Georgia, serif;
+      --sans: "Source Sans 3", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 17px;
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--blue);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+
+    a:hover {
+      color: var(--accent);
+    }
+
+    .container {
+      width: min(1120px, calc(100% - 48px));
+      margin: 0 auto;
+    }
+
+    .site-header {
+      background: var(--navy);
+      color: white;
+    }
+
+    .nav {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .logo {
+      color: white;
+      font-family: var(--serif);
+      font-size: 27px;
+      font-weight: 600;
+      letter-spacing: .2px;
+      text-decoration: none;
+      line-height: 1.1;
+    }
+
+    .logo span {
+      display: block;
+      margin-top: 4px;
+      font-family: var(--sans);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover {
+      color: #D8B49F;
+    }
+
+    .hero {
+      padding: 100px 0 108px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      align-items: center;
+      gap: 65px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      color: var(--navy);
+      font-family: var(--serif);
+      font-weight: 500;
+      line-height: 1.16;
+    }
+
+    h1 {
+      max-width: 690px;
+      margin: 18px 0 22px;
+      font-size: clamp(46px, 6vw, 68px);
+      letter-spacing: -1.5px;
+    }
+
+    h2 {
+      margin: 0 0 20px;
+      font-size: clamp(34px, 4vw, 46px);
+    }
+
+    h3 {
+      margin: 0 0 12px;
+      font-size: 25px;
+    }
+
+    .hero-copy {
+      max-width: 620px;
+      font-size: 20px;
+    }
+
+    .hero-art {
+      min-height: 350px;
+      padding: 42px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: var(--surface);
+      border-radius: 4px;
+    }
+
+    .hero-art .large-word {
+      color: var(--navy);
+      font-family: var(--serif);
+      font-size: clamp(48px, 6vw, 76px);
+      line-height: 1;
+    }
+
+    .hero-art .small-word {
+      margin-top: 16px;
+      color: var(--blue);
+      font-size: 14px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .hero-art p {
+      max-width: 290px;
+      margin-top: 28px;
+      font-size: 16px;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 13px 24px;
+      border: 1px solid var(--navy);
+      border-radius: 3px;
+      background: var(--navy);
+      color: white;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background .2s, color .2s;
+    }
+
+    .button:hover {
+      background: var(--blue);
+      border-color: var(--blue);
+      color: white;
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: var(--navy);
+    }
+
+    .button.secondary:hover {
+      background: var(--navy);
+      color: white;
+    }
+
+    section {
+      padding: 82px 0;
+    }
+
+    .section-intro {
+      max-width: 720px;
+      margin-bottom: 40px;
+    }
+
+    .section-intro p {
+      font-size: 18px;
+    }
+
+    .services {
+      background: white;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .service-card {
+      padding: 30px;
+      background: var(--background);
+      border-top: 4px solid var(--blue);
+    }
+
+    .service-number {
+      margin-bottom: 22px;
+      color: var(--accent);
+      font-family: var(--serif);
+      font-size: 22px;
+    }
+
+    .service-card p {
+      margin-bottom: 20px;
+    }
+
+    .service-card a {
+      font-weight: 700;
+    }
+
+    .approach-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 65px;
+      align-items: center;
+    }
+
+    .approach-panel {
+      padding: 40px;
+      background: var(--surface);
+    }
+
+    .approach-panel p {
+      margin-bottom: 0;
+    }
+
+    .audiences {
+      background: white;
+    }
+
+    .audience-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .audience-item {
+      padding-top: 20px;
+      border-top: 2px solid var(--accent);
+    }
+
+    .location {
+      background: var(--navy);
+      color: white;
+    }
+
+    .location h2 {
+      color: white;
+    }
+
+    .location p {
+      max-width: 760px;
+      font-size: 19px;
+    }
+
+    .location .eyebrow {
+      color: #E4B49A;
+    }
+
+    .contact {
+      background: var(--surface);
+    }
+
+    .contact-panel {
+      max-width: 760px;
+    }
+
+    footer {
+      padding: 34px 0;
+      background: var(--navy);
+      color: white;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: white;
+    }
+
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .phonetic {
+      font-family: "Noto Sans", sans-serif;
+    }
+
+    @media (max-width: 760px) {
+      .nav {
+        padding: 18px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .nav-links {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 14px 20px;
+      }
+
+      .hero {
+        padding: 68px 0;
+      }
+
+      .hero-grid,
+      .approach-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .hero-art {
+        min-height: 260px;
+      }
+
+      .service-grid,
+      .audience-list {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 60px 0;
+      }
+
+      .container {
+        width: min(100% - 36px, 1120px);
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Articula Language",
+    "description": "English language education and communication development for professionals, adults, and students.",
+    "areaServed": [
+      {
+        "@type": "AdministrativeArea",
+        "name": "Miami-Dade County, Florida"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "Broward County, Florida"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "Palm Beach County, Florida"
+      }
+    ],
+    "knowsAbout": [
+      "English language coaching",
+      "Business English",
+      "English pronunciation",
+      "Professional communication",
+      "Academic English",
+      "English language assessment"
+    ]
+  }
+  </script>
 </head>
+
 <body>
-    <h1>Welcome!</h1>
-    <p>We are glad you are here.</p>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="#home" aria-label="Articula Language home">
+        Articula
+        <span>Language</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#approach">Our Approach</a>
+        <a href="#assessment">Assessment</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">English language development</div>
+          <h1>Speak with confidence. Communicate with purpose.</h1>
+          <p class="hero-copy">
+            Language development for professionals, individuals, and students.
+            Strengthen your English, refine your pronunciation, and develop
+            the communication skills to succeed in work, school, and everyday life.
+          </p>
+          <div class="button-row">
+            <a class="button" href="#services">Explore our services</a>
+            <a class="button secondary" href="#contact">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Articula Language communication and learning">
+          <div class="large-word">Language<br>in action.</div>
+          <div class="small-word">Learn · Develop · Communicate</div>
+          <p>
+            Practical language education designed to help you communicate
+            more effectively in the situations that matter.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-intro">
+          <div class="eyebrow">What we offer</div>
+          <h2>Language skills for real life.</h2>
+          <p>
+            Whether you want to communicate more effectively at work,
+            feel more confident speaking English, or strengthen your academic
+            writing, Articula offers personalized language development
+            built around your goals.
+          </p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-number">01</div>
+            <h3>Professional English & Communication</h3>
+            <p>
+              Develop the language and communication skills needed to
+              participate confidently in professional environments.
+            </p>
+            <ul>
+              <li>Business English</li>
+              <li>Workplace communication</li>
+              <li>Pronunciation and speech clarity</li>
+              <li>Presentations and professional speaking</li>
+            </ul>
+            <a href="#contact">Explore professional coaching</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-number">02</div>
+            <h3>Personal English Development</h3>
+            <p>
+              Build confidence using English in everyday situations,
+              social settings, and conversations.
+            </p>
+            <ul>
+              <li>Conversational English</li>
+              <li>Speaking confidence</li>
+              <li>Pronunciation development</li>
+              <li>Personalized language coaching</li>
+            </ul>
+            <a href="#contact">Explore personal coaching</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-number">03</div>
+            <h3>Academic English Support</h3>
+            <p>
+              Strengthen academic language skills and develop clearer,
+              more effective written and spoken communication.
+            </p>
+            <ul>
+              <li>Essay and academic writing</li>
+              <li>Writing development and feedback</li>
+              <li>Presentation preparation</li>
+              <li>Language refinement</li>
+            </ul>
+            <a href="#contact">Explore academic support</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="approach">
+      <div class="container approach-grid">
+        <div>
+          <div class="eyebrow">The Articula approach</div>
+          <h2>More than learning the rules of a language.</h2>
+          <p>
+            Effective communication takes more than knowing vocabulary
+            and grammar. It takes practice, awareness, and the ability
+            to use language with clarity and confidence.
+          </p>
+          <p>
+            Articula focuses on practical language development:
+            understanding how English works, applying it in meaningful
+            situations, and building skills that continue to grow over time.
+          </p>
+        </div>
+
+        <div class="approach-panel">
+          <h3>Learning with purpose</h3>
+          <p>
+            Your goals guide the learning process. Sessions and learning
+            activities are designed around the communication situations
+            you want to navigate more effectively, whether professional,
+            academic, or personal.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="audiences">
+      <div class="container">
+        <div class="section-intro">
+          <div class="eyebrow">Who we help</div>
+          <h2>Language development for every next step.</h2>
+          <p>
+            Articula supports people with different language goals,
+            backgrounds, and levels of experience.
+          </p>
+        </div>
+
+        <div class="audience-list">
+          <article class="audience-item">
+            <h3>Professionals</h3>
+            <p>
+              For individuals who want to improve workplace communication,
+              pronunciation, presentations, and professional English.
+            </p>
+          </article>
+
+          <article class="audience-item">
+            <h3>Adults & Individuals</h3>
+            <p>
+              For adults who want to develop conversational English,
+              communicate more comfortably, and participate more fully
+              in everyday life.
+            </p>
+          </article>
+
+          <article class="audience-item">
+            <h3>Students</h3>
+            <p>
+              For students who need additional support with academic
+              English, essay writing, and school-related communication.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="location">
+      <div class="container">
+        <div class="eyebrow">Based in South Florida</div>
+        <h2>Local connection. Flexible learning.</h2>
+        <p>
+          Articula Language serves individuals and organizations in Miami
+          and throughout South Florida. Online language development
+          services also make it possible to work with learners beyond
+          the local area.
+        </p>
+      </div>
+    </section>
+
+    <section id="assessment">
+      <div class="container">
+        <div class="section-intro">
+          <div class="eyebrow">Know your starting point</div>
+          <h2>English language assessment.</h2>
+          <p>
+            Understanding your current language abilities can help
+            identify strengths, areas for development, and meaningful
+            next steps in your learning journey.
+          </p>
+          <p>
+            Contact Articula to ask about English language assessment
+            options and support.
+          </p>
+          <a class="button" href="#contact">Ask about assessment</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-panel">
+        <div class="eyebrow">Start a conversation</div>
+        <h2>Let's work on how you communicate.</h2>
+        <p>
+          Whether you are developing your professional English,
+          strengthening your pronunciation, or looking for academic
+          language support, we'd love to hear about your goals.
+        </p>
+        <p>
+          Get in touch with Articula Language to learn more about
+          available services and the right starting point for you.
+        </p>
+        <p><strong>Miami, Florida · Serving South Florida and online learners</strong></p>
+        <a class="button" href="mailto:ArticulaLanguage@gmail.com">Contact Articula</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div>
+        <strong>Articula Language</strong><br>
+        Language development. Communication with purpose.
+      </div>
+      <div>
+        <a href="#home">Back to top</a>
+        <p>© 2026 Articula Language. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
