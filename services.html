@@ -1,0 +1,699 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>English Language Coaching & Services in Miami | Articula Language</title>
+
+  <meta name="description" content="Explore English language services from Articula Language in Miami and South Florida: Business English, pronunciation coaching, conversational English and academic writing support. Online services available.">
+
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#122b46">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="English Language Services | Articula Language">
+  <meta property="og:description" content="Professional English coaching, personal language development and academic English support in Miami, South Florida and online.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:wght@400;500;600;700&family=Noto+Sans&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --background: #F4F6F5;
+      --surface: #E3EBE7;
+      --text: #1C2736;
+      --navy: #122B46;
+      --blue: #1F568A;
+      --accent: #B4532A;
+      --serif: "Source Serif 4", Georgia, serif;
+      --sans: "Source Sans 3", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--blue);
+      text-underline-offset: 4px;
+    }
+
+    a:hover { color: var(--accent); }
+
+    .container {
+      width: min(1100px, calc(100% - 48px));
+      margin: 0 auto;
+    }
+
+    header {
+      background: var(--navy);
+      color: white;
+    }
+
+    .nav {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .logo {
+      color: white;
+      font-family: var(--serif);
+      font-size: 27px;
+      font-weight: 600;
+      text-decoration: none;
+      line-height: 1.1;
+    }
+
+    .logo span {
+      display: block;
+      margin-top: 4px;
+      font-family: var(--sans);
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    .nav-links a {
+      color: white;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .nav-links a[aria-current="page"] {
+      color: #BFD4E5;
+      text-decoration: underline;
+      text-underline-offset: 7px;
+    }
+
+    h1, h2, h3 {
+      color: var(--navy);
+      font-family: var(--serif);
+      font-weight: 500;
+      line-height: 1.2;
+    }
+
+    h1 {
+      max-width: 850px;
+      margin: 15px 0 22px;
+      font-size: clamp(42px, 6vw, 64px);
+    }
+
+    h2 {
+      margin-top: 0;
+      font-size: clamp(32px, 4vw, 43px);
+    }
+
+    h3 {
+      font-size: 25px;
+      margin-top: 0;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .hero {
+      padding: 85px 0;
+    }
+
+    .hero p {
+      max-width: 760px;
+      font-size: 20px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 13px 24px;
+      border-radius: 3px;
+      background: var(--navy);
+      color: white;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .button:hover {
+      background: var(--blue);
+      color: white;
+    }
+
+    .intro {
+      max-width: 760px;
+      margin-bottom: 38px;
+    }
+
+    .service-section {
+      padding: 76px 0;
+      border-top: 1px solid #D9E0DD;
+    }
+
+    .service-section:nth-of-type(even) {
+      background: white;
+    }
+
+    .service-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 65px;
+      align-items: start;
+    }
+
+    .service-content p {
+      margin-bottom: 18px;
+    }
+
+    .service-content ul {
+      padding-left: 22px;
+    }
+
+    .service-content li {
+      padding: 4px 0;
+    }
+
+    .service-panel {
+      padding: 34px;
+      background: var(--surface);
+      border-radius: 3px;
+    }
+
+    .service-panel p:last-child {
+      margin-bottom: 0;
+    }
+
+    .number {
+      color: var(--accent);
+      font-family: var(--serif);
+      font-size: 23px;
+    }
+
+    .location-section {
+      padding: 75px 0;
+      background: var(--navy);
+      color: white;
+    }
+
+    .location-section h2 {
+      color: white;
+    }
+
+    .location-section .eyebrow {
+      color: #E4B49A;
+    }
+
+    .location-section p {
+      max-width: 780px;
+      font-size: 19px;
+    }
+
+    .faq {
+      padding: 78px 0;
+      background: white;
+    }
+
+    .faq-item {
+      padding: 24px 0;
+      border-bottom: 1px solid #D9E0DD;
+    }
+
+    .faq-item h3 {
+      margin-bottom: 10px;
+      font-size: 22px;
+    }
+
+    .faq-item p {
+      max-width: 850px;
+      margin-bottom: 0;
+    }
+
+    .contact-section {
+      padding: 78px 0;
+      background: var(--surface);
+    }
+
+    .contact-section .content {
+      max-width: 750px;
+    }
+
+    footer {
+      padding: 32px 0;
+      background: var(--navy);
+      color: white;
+      font-size: 14px;
+    }
+
+    footer a { color: white; }
+
+    .footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    @media (max-width: 760px) {
+      .container {
+        width: calc(100% - 36px);
+      }
+
+      .nav {
+        padding: 18px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .nav-links {
+        gap: 12px 18px;
+      }
+
+      .hero {
+        padding: 60px 0;
+      }
+
+      .service-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+
+      .service-section,
+      .faq,
+      .contact-section {
+        padding: 58px 0;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "EducationalOrganization",
+        "@id": "#organization",
+        "name": "Articula Language",
+        "description": "English language education and communication development for professionals, adults and students in Miami and South Florida, with online services available.",
+        "areaServed": [
+          {
+            "@type": "AdministrativeArea",
+            "name": "Miami-Dade County, Florida"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Broward County, Florida"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Palm Beach County, Florida"
+          }
+        ],
+        "knowsAbout": [
+          "Business English",
+          "Professional English communication",
+          "English pronunciation coaching",
+          "Conversational English",
+          "Academic English",
+          "Essay writing support",
+          "Presentation preparation"
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "name": "English Language Services",
+        "description": "Professional English coaching, personal language development and academic English support.",
+        "about": {
+          "@id": "#organization"
+        }
+      },
+      {
+        "@type": "Service",
+        "name": "Professional English and Communication",
+        "serviceType": "Business English and professional communication coaching",
+        "provider": {
+          "@id": "#organization"
+        },
+        "areaServed": "Miami and South Florida"
+      },
+      {
+        "@type": "Service",
+        "name": "Personal English Development",
+        "serviceType": "Conversational English and personalized language development",
+        "provider": {
+          "@id": "#organization"
+        },
+        "areaServed": "Miami and South Florida"
+      },
+      {
+        "@type": "Service",
+        "name": "Academic English Support",
+        "serviceType": "Academic English and writing development",
+        "provider": {
+          "@id": "#organization"
+        },
+        "areaServed": "Miami and South Florida"
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="index.html">
+      Articula
+      <span>Language</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="services.html" aria-current="page">Services</a>
+      <a href="index.html#assessment">Assessment</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container">
+      <div class="eyebrow">English language education and development</div>
+
+      <h1>English language coaching for the way you communicate.</h1>
+
+      <p>
+        Articula Language provides professional English coaching,
+        personal language development, and academic English support
+        for individuals with different goals and communication needs.
+      </p>
+
+      <p>
+        Based in Miami, Florida, we serve learners throughout South Florida
+        and offer online services beyond the region.
+      </p>
+
+      <a class="button" href="index.html#contact">Ask about our services</a>
+    </div>
+  </section>
+
+  <section class="service-section">
+    <div class="container">
+      <div class="intro">
+        <div class="eyebrow">Our services</div>
+        <h2>Three pathways to stronger communication.</h2>
+        <p>
+          Language development looks different for everyone.
+          Some people want to communicate more effectively at work.
+          Others want to feel more comfortable speaking English in daily
+          life or develop stronger academic writing skills.
+          Articula offers support across all three areas.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-section" id="professional">
+    <div class="container service-layout">
+      <div class="service-content">
+        <div class="number">01</div>
+        <h2>Professional English & Communication</h2>
+
+        <p>
+          Communicating effectively in the workplace involves more than
+          knowing English grammar and vocabulary. It requires clarity,
+          confidence, appropriate language, and the ability to adapt
+          communication to different professional situations.
+        </p>
+
+        <p>
+          Articula helps professionals strengthen their English and
+          develop communication skills for meetings, presentations,
+          workplace interactions, and professional relationships.
+        </p>
+
+        <h3>Areas of development</h3>
+        <ul>
+          <li>Business English and workplace vocabulary</li>
+          <li>Professional speaking and communication</li>
+          <li>English pronunciation and speech clarity</li>
+          <li>Presentation preparation and delivery</li>
+          <li>Listening and participation in professional discussions</li>
+          <li>Confidence communicating with colleagues and clients</li>
+        </ul>
+      </div>
+
+      <aside class="service-panel">
+        <h3>Communicate with greater confidence at work.</h3>
+        <p>
+          Professional English development is designed for individuals
+          who want to express ideas clearly, participate more comfortably
+          in workplace conversations, and strengthen their professional
+          communication skills.
+        </p>
+        <p>
+          Sessions can focus on specific workplace situations and
+          individual learning goals.
+        </p>
+        <a href="index.html#contact">Inquire about professional coaching</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="service-section" id="personal">
+    <div class="container service-layout">
+      <div class="service-content">
+        <div class="number">02</div>
+        <h2>Personal English Development</h2>
+
+        <p>
+          English can open doors to new relationships, experiences,
+          opportunities, and greater independence. Developing confidence
+          in everyday communication makes it easier to participate
+          in conversations and navigate daily situations.
+        </p>
+
+        <p>
+          Articula provides personalized English language development
+          for adults who want to improve their speaking, listening,
+          vocabulary, pronunciation, and conversational skills.
+        </p>
+
+        <h3>Areas of development</h3>
+        <ul>
+          <li>Conversational English and everyday speaking</li>
+          <li>English listening and comprehension</li>
+          <li>Vocabulary development</li>
+          <li>Pronunciation and speaking confidence</li>
+          <li>Social communication and practical language</li>
+          <li>Personalized English learning plans</li>
+        </ul>
+      </div>
+
+      <aside class="service-panel">
+        <h3>Feel more comfortable using English every day.</h3>
+        <p>
+          Personal English development is appropriate for adults who
+          want to strengthen their communication skills, whether they
+          are new to English, continuing their learning, or looking
+          to become more fluent and confident.
+        </p>
+        <p>
+          Learning activities are shaped around practical communication
+          goals and real-life situations.
+        </p>
+        <a href="index.html#contact">Inquire about personal coaching</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="service-section" id="academic">
+    <div class="container service-layout">
+      <div class="service-content">
+        <div class="number">03</div>
+        <h2>Academic English Support</h2>
+
+        <p>
+          Academic communication requires students to organize ideas,
+          express arguments, understand academic vocabulary, and
+          communicate information clearly in writing and speech.
+        </p>
+
+        <p>
+          Articula offers English language support for students who
+          need additional help developing academic writing and
+          communication skills.
+        </p>
+
+        <h3>Areas of development</h3>
+        <ul>
+          <li>Essay writing and written expression</li>
+          <li>Academic vocabulary and language development</li>
+          <li>Grammar, sentence structure, and clarity</li>
+          <li>Organization and development of written ideas</li>
+          <li>Writing feedback and language refinement</li>
+          <li>Presentation preparation and academic speaking</li>
+        </ul>
+      </div>
+
+      <aside class="service-panel">
+        <h3>Build stronger academic communication skills.</h3>
+        <p>
+          Academic English support is intended for students who want
+          to improve how they communicate ideas, develop writing skills,
+          and become more confident with academic language.
+        </p>
+        <p>
+          Support focuses on language development and helping students
+          strengthen their own writing and communication abilities.
+        </p>
+        <a href="index.html#contact">Inquire about academic support</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="location-section">
+    <div class="container">
+      <div class="eyebrow">Serving Miami and South Florida</div>
+      <h2>Language development, locally and online.</h2>
+
+      <p>
+        Articula Language is based in Miami, Florida, and serves
+        individuals throughout Miami-Dade, Broward, and Palm Beach
+        counties. Online English coaching and language development
+        services are also available to learners in other locations.
+      </p>
+
+      <p>
+        Whether your goals involve professional communication,
+        everyday English, or academic writing, Articula offers
+        a practical approach to language development.
+      </p>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="container">
+      <div class="intro">
+        <div class="eyebrow">Frequently asked questions</div>
+        <h2>English language services: common questions.</h2>
+      </div>
+
+      <article class="faq-item">
+        <h3>What English language services does Articula offer?</h3>
+        <p>
+          Articula offers three main areas of English language
+          development: Professional English and Communication,
+          Personal English Development, and Academic English Support.
+          Services address workplace communication, pronunciation,
+          conversational English, academic writing, and presentations.
+        </p>
+      </article>
+
+      <article class="faq-item">
+        <h3>Does Articula offer English coaching in Miami?</h3>
+        <p>
+          Yes. Articula Language is based in Miami, Florida, and
+          serves individuals throughout South Florida. Contact
+          Articula to discuss service availability and arrangements.
+        </p>
+      </article>
+
+      <article class="faq-item">
+        <h3>Are online English language services available?</h3>
+        <p>
+          Yes. Articula offers online language development services,
+          making it possible to work with learners beyond Miami
+          and South Florida.
+        </p>
+      </article>
+
+      <article class="faq-item">
+        <h3>Can I improve my English pronunciation?</h3>
+        <p>
+          Yes. Pronunciation and speech clarity are areas of
+          development within both professional and personal English
+          coaching. Learning can focus on clearer speech,
+          pronunciation awareness, and communication confidence.
+        </p>
+      </article>
+
+      <article class="faq-item">
+        <h3>Does Articula provide academic English and essay writing support?</h3>
+        <p>
+          Yes. Academic English support includes essay writing
+          development, academic vocabulary, grammar, sentence
+          structure, written clarity, and presentation preparation.
+        </p>
+      </article>
+
+      <article class="faq-item">
+        <h3>Can English coaching be personalized to my goals?</h3>
+        <p>
+          Articula's language development approach considers
+          individual communication goals and areas for improvement.
+          Contact Articula to discuss your needs and the most
+          appropriate service.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="container content">
+      <div class="eyebrow">Your next step</div>
+      <h2>Let's develop your communication skills.</h2>
+
+      <p>
+        Every learner has different goals. Tell us what you would
+        like to improve, and get in touch to learn more about
+        Articula's English language services.
+      </p>
+
+      <a class="button" href="index.html#contact">Contact Articula Language</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-row">
+    <div>
+      <strong>Articula Language</strong><br>
+      Language development. Communication with purpose.
+    </div>
+    <div>
+      <a href="index.html">Home</a> ·
+      <a href="index.html#contact">Contact</a>
+      <p>© 2026 Articula Language. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
